@@ -1,0 +1,19 @@
+{
+  "name": "docker-node-app",
+  "version": "1.0.0",
+  "description": "A simple Node.js/Express web app, containerized with Docker",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "echo \"No tests yet\" && exit 0"
+  },
+  "keywords": ["docker", "express", "nodejs"],
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
